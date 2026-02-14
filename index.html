@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة محمية 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>ادخل كلمة المرور للدخول</h2>
+        <input type="password" id="password" placeholder="كلمة المرور">
+        <button onclick="checkPassword()">دخول</button>
+        <div class="error" id="error"></div>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            const correctPassword = "Shahd1822024"; // ضع هنا الباسورد اللي تحبه
+            if(password === correctPassword){
+                window.location.href = "home.html";
+            } else {
+                document.getElementById('error').innerText = "كلمة المرور خاطئة، حاول مرة تانية!";
+            }
+        }
+    </script>
+</body>
+</html>
